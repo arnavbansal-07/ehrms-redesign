@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>e-HRMS UP – Government of Uttar Pradesh</title>
+  <link rel="preload" href="style.css" as="style">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-left">
+      <a class="logo" href="/" aria-label="Government of Uttar Pradesh home">
+        <img src="assets/logos/gov-logo.svg" alt="Government of Uttar Pradesh emblem" loading="lazy" width="64" height="64">
+      </a>
+      <div class="portal-title" aria-label="Portal title">
+        <span class="title-primary">eHRMS – Government of Uttar Pradesh</span>
+        <span class="title-secondary">Digital Employee Services</span>
+      </div>
+    </div>
+
+    <nav class="primary-nav" aria-label="Primary">
+      <ul class="nav-links">
+        <li><a class="nav-link" href="#">Home</a></li>
+        <li><a class="nav-link" href="#">Employee Login</a></li>
+        <li><a class="nav-link" href="#">Department Login</a></li>
+        <li>
+          <button class="nav-link has-mega" id="mega-trigger" aria-expanded="false" aria-controls="mega-menu">
+            Employee Services
+          </button>
+        </li>
+        <li><a class="nav-link" href="#">Reports</a></li>
+        <li><a class="nav-link" href="#">Dashboard</a></li>
+        <li><a class="nav-link" href="#">Help</a></li>
+        <li><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button theme-toggle"
+              id="theme-toggle"
+              type="button"
+              aria-label="Toggle color theme">
+        <span class="theme-icon sun" aria-hidden="true">☀️</span>
+        <span class="theme-icon moon" aria-hidden="true">🌙</span>
+      </button>
+      <button class="icon-button nav-toggle"
+              id="nav-toggle"
+              aria-label="Open navigation"
+              aria-expanded="false"
+              aria-controls="mobile-drawer">
+        <span class="sr-only">Open navigation</span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mega-menu" id="mega-menu" aria-label="Employee Services" hidden>
+    <div class="mega-menu__grid">
+      <div class="mega-menu__column">
+        <h3>Employee Services</h3>
+        <ul>
+          <li><a href="#">Leave Application</a></li>
+          <li><a href="#">Attendance Summary</a></li>
+          <li><a href="#">Service Book</a></li>
+          <li><a href="#">Salary Slip Download</a></li>
+        </ul>
+      </div>
+      <div class="mega-menu__column">
+        <h3>Department Tools</h3>
+        <ul>
+          <li><a href="#">Department Login</a></li>
+          <li><a href="#">Transfer Tracker</a></li>
+          <li><a href="#">Promotion Status</a></li>
+          <li><a href="#">Seniority List</a></li>
+        </ul>
+      </div>
+      <div class="mega-menu__column">
+        <h3>Help &amp; Support</h3>
+        <ul>
+          <li><a href="#">Portal Guide</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Contact Desk</a></li>
+          <li><a href="#">Accessibility</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-drawer" id="mobile-drawer" hidden aria-label="Mobile navigation">
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <div class="drawer-panel" role="dialog" aria-modal="true">
+      <div class="drawer-header">
+        <p>Navigation</p>
+        <button class="icon-button drawer-close" id="drawer-close" aria-label="Close navigation">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <ul class="drawer-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Employee Login</a></li>
+        <li><a href="#">Department Login</a></li>
+        <li><button class="drawer-mega" data-drawer-section="services">Employee Services</button></li>
+        <li class="drawer-sublist" data-section="services">
+          <a href="#">Leave Application</a>
+          <a href="#">Attendance Summary</a>
+          <a href="#">Service Book</a>
+          <a href="#">Transfer / Promotion</a>
+        </li>
+        <li><a href="#">Reports</a></li>
+        <li><a href="#">Dashboard</a></li>
+        <li><a href="#">Help</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Modern Government HR Platform</p>
+        <h1>Unified services for every Uttar Pradesh employee</h1>
+        <p>Process leaves, attendance, transfers, promotions, and service records through a transparent, mobile-first experience tailored for departments and employees.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn primary">Employee Login</a>
+          <a href="#" class="btn ghost">Explore Services</a>
+        </div>
+        <ul class="hero-metrics">
+          <li>
+            <strong>35+</strong>
+            <span>Integrated services</span>
+          </li>
+          <li>
+            <strong>75k</strong>
+            <span>Active employees</span>
+          </li>
+          <li>
+            <strong>24x7</strong>
+            <span>Secure portal access</span>
+          </li>
+        </ul>
+      </div>
+      <figure class="hero-visual" aria-hidden="true">
+        <img src="assets/illustrations/hero-illustration.svg" alt="eHRMS illustration" loading="lazy">
+      </figure>
+    </section>
+
+    <section class="quick-actions" aria-label="Quick actions">
+      <header>
+        <p class="eyebrow">Quick Actions</p>
+        <h2>Access core services in one place</h2>
+        <p>Secure login, registration, reports, and departmental workflows with guided experiences.</p>
+      </header>
+      <div class="action-grid">
+        <article class="card action-card">
+          <h3>Employee Login</h3>
+          <p>Sign in to manage attendance, leave, and service records.</p>
+          <a href="#" class="btn link">Access portal</a>
+        </article>
+        <article class="card action-card">
+          <h3>Department Login</h3>
+          <p>Department officials can track transfers, promotions, and approvals.</p>
+          <a href="#" class="btn link">Launch console</a>
+        </article>
+        <article class="card action-card">
+          <h3>Registration</h3>
+          <p>Onboard new employees with verified credentials and digital service books.</p>
+          <a href="#" class="btn link">Start registration</a>
+        </article>
+        <article class="card action-card">
+          <h3>Employee Services</h3>
+          <p>Leave, attendance, and salary tools optimized for everyday tasks.</p>
+          <a href="#" class="btn link">View services</a>
+        </article>
+        <article class="card action-card">
+          <h3>Transfer &amp; Promotion</h3>
+          <p>Monitor requests, approvals, and seniority with real-time updates.</p>
+          <a href="#" class="btn link">Track status</a>
+        </article>
+        <article class="card action-card">
+          <h3>Reports</h3>
+          <p>Download department summaries, attendance data, and vacancy reports.</p>
+          <a href="#" class="btn link">Generate reports</a>
+        </article>
+        <article class="card action-card">
+          <h3>Contact &amp; Support</h3>
+          <p>Reach the help desk or browse FAQs for faster resolutions.</p>
+          <a href="#" class="btn link">Get support</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="info-grid">
+      <article class="card process-card">
+        <p class="eyebrow">How it works</p>
+        <h2>Transparent workflows for every department</h2>
+        <ol class="process-steps">
+          <li>
+            <strong>1. Authenticate</strong>
+            <span>Secure login with employee ID and OTP validations.</span>
+          </li>
+          <li>
+            <strong>2. Submit requests</strong>
+            <span>Initiate leaves, transfers, and service updates in guided forms.</span>
+          </li>
+          <li>
+            <strong>3. Department review</strong>
+            <span>Department heads track, comment, and approve digitally.</span>
+          </li>
+          <li>
+            <strong>4. Real-time tracking</strong>
+            <span>Employees receive instant status notifications and reports.</span>
+          </li>
+        </ol>
+      </article>
+      <article class="card announcements">
+        <p class="eyebrow">Announcements</p>
+        <h2>Latest updates from eHRMS</h2>
+        <ul class="announcement-list">
+          <li>
+            <span class="badge success">New</span>
+            <div>
+              <strong>Biometric attendance rollout</strong>
+              <p>Phase-wise deployment begins across divisions from 15 Nov.</p>
+            </div>
+          </li>
+          <li>
+            <span class="badge info">Alert</span>
+            <div>
+              <strong>Transfer cycle 2025</strong>
+              <p>Submit transfer preferences by 30 Nov for priority processing.</p>
+            </div>
+          </li>
+          <li>
+            <span class="badge neutral">Info</span>
+            <div>
+              <strong>Service book digitization</strong>
+              <p>All departments must complete uploading documents by 10 Dec.</p>
+            </div>
+          </li>
+        </ul>
+        <a href="#" class="btn outline">View all announcements</a>
+      </article>
+    </section>
+
+    <section class="insights">
+      <header>
+        <p class="eyebrow">Operational Insights</p>
+        <h2>Real-time dashboards and analytics</h2>
+        <p>Keep track of workforce planning, attendance, and compliance through dynamic dashboards.</p>
+      </header>
+      <div class="insight-grid">
+        <article class="card insight-card">
+          <div>
+            <p class="label">Attendance compliance</p>
+            <strong>98.4%</strong>
+          </div>
+          <p>State-wide biometric adherence over the last 30 days.</p>
+        </article>
+        <article class="card insight-card">
+          <div>
+            <p class="label">Leaves processed</p>
+            <strong>12,450</strong>
+          </div>
+          <p>Average number of approved leave applications per month.</p>
+        </article>
+        <article class="card insight-card">
+          <div>
+            <p class="label">Open transfers</p>
+            <strong>640</strong>
+          </div>
+          <p>In-review transfer requests with live tracking for employees.</p>
+        </article>
+        <article class="card insight-card">
+          <div>
+            <p class="label">Reports generated</p>
+            <strong>4,320</strong>
+          </div>
+          <p>Monthly department and compliance reports downloaded.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <p class="eyebrow">eHRMS Uttar Pradesh</p>
+        <p>Digitally transforming employee services, compliance, and transparency for every government department.</p>
+      </div>
+      <div>
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">Portal Guide</a></li>
+          <li><a href="#">Policy Documents</a></li>
+          <li><a href="#">Data Security</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Support</h3>
+        <ul>
+          <li><a href="#">Help Desk</a></li>
+          <li><a href="#">Accessibility</a></li>
+          <li><a href="#">Contact Directorate</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-copy">© Government of Uttar Pradesh · eHRMS Directorate</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
